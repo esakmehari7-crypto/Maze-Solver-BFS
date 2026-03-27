@@ -1,0 +1,15 @@
+C:\Users\yakob\OneDrive\Desktop\Maze solver\bin\Debug\net8.0\Maze solver.exe
+C:\Users\yakob\OneDrive\Desktop\Maze solver\bin\Debug\net8.0\Maze solver.deps.json
+C:\Users\yakob\OneDrive\Desktop\Maze solver\bin\Debug\net8.0\Maze solver.runtimeconfig.json
+C:\Users\yakob\OneDrive\Desktop\Maze solver\bin\Debug\net8.0\Maze solver.dll
+C:\Users\yakob\OneDrive\Desktop\Maze solver\bin\Debug\net8.0\Maze solver.pdb
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.AssemblyInfoInputs.cache
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.AssemblyInfo.cs
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.csproj.CoreCompileInputs.cache
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.sourcelink.json
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.dll
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\refint\Maze solver.dll
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.pdb
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\Maze solver.genruntimeconfig.cache
+C:\Users\yakob\OneDrive\Desktop\Maze solver\obj\Debug\net8.0\ref\Maze solver.dll
